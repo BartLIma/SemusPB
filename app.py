@@ -106,10 +106,10 @@ def buscar_coordenadas_municipio(nome_municipio):
     # Isso evita cair sempre em João Pessoa e mostra visualmente que o ponto está no interior se for o caso
     return -7.0600, -36.3600
 
-# --- PAINEL LATERAL DE BUSCA ---
+# --- PAINEL LATERAL DE BUSCA --- DATA DA ATAULIZAÇÃO DOS DADOS
 with st.sidebar:
     st.header("🔍 Painel de Busca")
-    st.write("Versão: 10/11/2026")
+    st.write("Versão: 03/12/2026")
     st.write("Selecione:")
     
     busca_termo = st.text_input("Digite o Município ou Secretário:", value="")
